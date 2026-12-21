@@ -1,0 +1,5 @@
+project_id = "rotation"
+
+# The api function checks its own session tokens, so Supabase shouldn't ask for a JWT too.
+[functions.api]
+verify_jwt = false
